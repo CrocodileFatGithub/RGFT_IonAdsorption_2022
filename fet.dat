@@ -1,0 +1,27 @@
+chi=1.0000e+00,Nm=1.0000e+02
+fc_m= 0.000e+00,fc_M= 0.000e+00,delt_fc= 5.000e-02
+fc= 0.000e+00,Chg_surf=-5.000e-02
+L_Deby_P=7.8693e-01,L_Deby_S=7.8693e-01,L_Bjer_S=7.1130e-01
+H0=8.3776e-01,V_p=4.1888e+02,dens_graft=2.0000e-03
+lx=5.0000e+00,Nx=500,dx=1.0000e-02
+Ns0=200,ds0=5.0000e-01
+b0=1.0000e+00,v0=4.1888e+00,p0=2.3873241e-01
+c0_plus=3.0110e-02,c0_minus=6.0220e-02
+Z_plus=2,Z_minus=1
+a_plus= 1.500e-01,a_minus= 1.500e-01
+v_plus= 1.414e-02,v_minus= 1.414e-02
+v_plus_ratio= 3.375e-03,v_minus_ratio= 3.375e-03
+eps_r_P=8.0000e+01,eps_r_S=8.0000e+01,eps_r_W=8.0000e+01
+eps_P=1.1188e-01,eps_S=1.1188e-01
+phB_bulk=9.98723e-01
+miu_s=-1.000e+00,zs=3.6787914e-01
+A_r= 2.300e-16
+wopt= 1.000e-02,wcmp= 5.000e+01
+Sm1=2.0000e-08,Sm2=1.0000e-04
+wopt_PB=1.0000e-01,Sm_PB=1.0000e-10,MaxIT_PB=1
+PB_step=1
+kappa_bulk=1.2708e+00,u2_plus=-1.6086e+00,u2_minus=-4.0216e-01
+eps_r_W=8.0000e+01,Delta_image=0.0000e+00
+G_k_max=  1.00e+04,G_Nk=52
+Read W initial
+with self energy
